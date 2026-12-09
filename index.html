@@ -13,8 +13,16 @@
         Bienvenue sur le site officiel d'<strong>ELIE IA ULTRA</strong>, l'intelligence artificielle complète créée par Elie :
         discussion intelligente en français, résumé de fichiers PDF, création d'images HD et voix off.
     </p>
-    <a href="https://streamlit.app" style="display: inline-block; background: #10b981; color: white; padding: 15px 30px; text-decoration: none; font-size: 20px; border-radius: 10px; font-weight: bold; margin-top: 20px;">
+    <button onclick="ouvrirIA()" style="cursor: pointer; border: none; background: #10b981; color: white; padding: 15px 30px; font-size: 20px; border-radius: 10px; font-weight: bold; margin-top: 20px;">
         Lancer ELIE IA ULTRA ✨
-    </a>
+    </button>
+
+    <script>
+        function ouvrirIA() {
+            const nom = "elie-ia-ultra";
+            const domaine = ".streamlit" + ".app";
+            window.location.href = "https://" + nom + domaine;
+        }
+    </script>
 </body>
 </html>
